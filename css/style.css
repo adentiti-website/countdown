@@ -1,4 +1,20 @@
 
+    .role-summary-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+    .role-summary-card,.role-detail {border-radius:14px;padding:1.75rem;background:var(--card-bg,#fff);box-shadow:0 5px 22px rgba(0,0,0,.07)}
+    .role-meta {display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+    .role-meta span {display:inline-block;border:1px solid #cbd5e1;border-radius:999px;padding:.3rem .7rem;font-size:.85rem}
+    .role-summary-card {display:flex;flex-direction:column;align-items:flex-start}
+    .role-summary-card .btn {margin-top:auto}
+    .role-detail {max-width:1050px;margin:auto}
+    .role-detail h3 {font-size:1.65rem}
+    .role-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin:1.5rem 0}
+    .role-columns li {margin-bottom:.55rem}
+    .role-summary-card p {flex-grow:1}
+    .opportunity-note {border-left:4px solid #2563eb;background:#eff6ff;color:#172554;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px}
+    .section-head {max-width:850px;margin-left:auto;margin-right:auto}
+    .application-note {margin:1rem 0}
+    @media(max-width:850px){.role-summary-grid,.role-columns{grid-template-columns:1fr}}
+
 /* ============================================
    ADENTITI HERO ENHANCEMENT
 ============================================ */
