@@ -1,0 +1,40 @@
+/* Homepage only: load after style.css. */
+body.adentiti-storefront {margin:0;background:#f5f2eb;color:#171717;font-family:Inter,Arial,sans-serif;}
+.adentiti-storefront *, .adentiti-storefront *::before,.adentiti-storefront *::after{box-sizing:border-box}
+.adentiti-storefront .site-header{background:#111!important;color:#fff!important;position:relative}
+.adentiti-storefront .site-header .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+.adentiti-storefront .site-header a{color:#fff!important;text-decoration:none}
+.adentiti-storefront .brand-logo{max-width:150px;max-height:56px;object-fit:contain}
+.adentiti-storefront .nav-links{display:flex;flex-wrap:wrap;gap:20px}
+.adentiti-storefront .lux-hero{background:#111;color:#f5f2eb;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:clamp(32px,8vw,120px)}
+.adentiti-storefront .lux-hero h1{color:#f5f2eb;font:400 clamp(42px,7vw,105px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:24px 0}
+.adentiti-storefront .lux-hero p{color:#e2ddd3;line-height:1.7}
+.adentiti-storefront .lux-hero img{width:100%;max-height:620px;object-fit:contain}
+.adentiti-storefront .lux-kicker{font-size:12px;letter-spacing:.18em;font-weight:600;color:#765c32}
+.adentiti-storefront .lux-hero .lux-kicker{color:#d6bd8c}
+.adentiti-storefront .lux-button{display:inline-block;background:#b49a6c;color:#111!important;padding:15px 24px;text-decoration:none;font-weight:600;margin:12px 0;border-radius:0}
+.adentiti-storefront .lux-link{display:block;color:inherit;margin:12px 0;text-underline-offset:4px}
+.adentiti-storefront .lux-collection{padding:clamp(24px,6vw,90px);max-width:1600px;margin:auto}
+.adentiti-storefront .lux-collection h2{font:400 clamp(32px,4vw,56px)/1.1 Georgia,serif;margin:18px 0 36px;color:#171717}
+.adentiti-storefront .lux-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.adentiti-storefront .lux-grid article{min-width:0}
+.adentiti-storefront .lux-grid img,.adentiti-storefront .lux-art{width:100%;aspect-ratio:4/5;object-fit:contain;background:#e8e4db}
+.adentiti-storefront .lux-art{display:flex;flex-direction:column;justify-content:center;align-items:center;font:32px Georgia;color:#f5f2eb;background:#242424}
+.adentiti-storefront .lux-art span{font:10px Inter,sans-serif;letter-spacing:.15em;margin-top:20px}
+.adentiti-storefront .lux-grid h3{font:400 28px Georgia;margin:12px 0;color:#171717}
+.adentiti-storefront .lux-price{font-weight:600}.adentiti-storefront .lux-status{font-size:13px;color:#625a4d}
+.adentiti-storefront .lux-grid .lux-kicker{margin-top:20px}
+.adentiti-storefront .makore-showcase,.adentiti-storefront .home-mission-strip,.adentiti-storefront main>.section{background:#f5f2eb!important;color:#171717}
+.adentiti-storefront .makore-section-heading h2,.adentiti-storefront .makore-section-heading h2 span,.adentiti-storefront .makore-details h3,.adentiti-storefront .makore-stats strong,.adentiti-storefront .makore-price strong,.adentiti-storefront .section-head h2{color:#171717!important}
+.adentiti-storefront .makore-eyebrow,.adentiti-storefront .makore-brand,.adentiti-storefront .mission-strip-grid span{color:#765c32!important;background:transparent}
+.adentiti-storefront .makore-main-image,.adentiti-storefront .makore-gallery-image,.adentiti-storefront .makore-purchase,.adentiti-storefront .makore-stats>div,.adentiti-storefront .mission-strip-grid div,.adentiti-storefront .premium-card{background:#fff!important;border:1px solid #dcd6c9!important;border-radius:4px!important;box-shadow:none!important}
+.adentiti-storefront .makore-preorder-btn,.adentiti-storefront .btn-primary{background:#b49a6c!important;color:#111!important;border-radius:0!important;box-shadow:none!important}
+.adentiti-storefront .makore-ribbon,.adentiti-storefront .makore-bottom-banner,.adentiti-storefront .home-dark-feature,.adentiti-storefront .cta-strip,.adentiti-storefront .site-footer{background:#171717!important;color:#f5f2eb!important;border-radius:0}
+.adentiti-storefront .site-footer a{color:#f5f2eb!important}
+.adentiti-storefront a:focus-visible,.adentiti-storefront button:focus-visible{outline:3px solid #b49a6c;outline-offset:4px}
+@media(max-width:900px){.adentiti-storefront .lux-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.adentiti-storefront .lux-hero,.adentiti-storefront .lux-grid{grid-template-columns:1fr}.adentiti-storefront .site-header .nav{flex-direction:column;align-items:flex-start}.adentiti-storefront .site-header .nav-links{display:flex;flex-wrap:wrap;gap:12px}}
+@media(prefers-reduced-motion:reduce){.adentiti-storefront *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Cinematic homepage overrides */
+body.cinema{background:#101010;color:#f5f2eb}.cinema .cin-hero{min-height: min(680px,85vh);display:flex;align-items:end;padding:clamp(28px,7vw,100px);background:linear-gradient(90deg,#101010 8%,#101010cc 40%,#10101022),linear-gradient(0deg,#101010,transparent 45%),url('/images/portfolio-1.jpg') center/cover no-repeat}.cin-copy{max-width:650px}.cinema .cin-copy h1{font:700 clamp(48px,8vw,100px)/.98 Inter,Arial,sans-serif;letter-spacing:-.065em;color:#fff;margin:20px 0}.cin-copy p{font-size:1.1rem;line-height:1.7;color:#ddd}.cinema .cin-kicker{color:#d9bd88;font-size:.75rem;letter-spacing:.18em;font-weight:700}.cinema .cin-btn{display:inline-block;background:#f5f2eb;color:#111;text-decoration:none;padding:13px 20px;border-radius:4px;font-weight:700;margin:8px 4px 0 0}.cinema .cin-btn.secondary{background:#292929;color:#fff;border:1px solid #777}.cinema .cin-btn:focus-visible,.cin-tabs a:focus-visible{outline:3px solid #d9bd88;outline-offset:3px}.cin-catalog{padding:35px clamp(20px,5vw,80px) 80px}.cinema .cin-catalog h2{color:#fff;font-size:clamp(24px,3vw,38px);margin:32px 0 18px}.cin-tabs{display:flex;gap:12px;flex-wrap:wrap}.cin-tabs a{color:#eee;border:1px solid #666;border-radius:30px;padding:8px 18px;text-decoration:none}.cin-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:18px;overflow-x:auto;padding:8px 0 20px;scroll-snap-type:x proximity}.cin-card{min-width:0;background:#1b1b1b;border:1px solid #333;border-radius:8px;overflow:hidden;scroll-snap-align:start}.cin-poster{aspect-ratio:16/10;position:relative;display:grid;place-items:center;background:linear-gradient(135deg,#39332a,#141414);overflow:hidden}.cin-poster span{padding:20px;font:28px Georgia,serif;text-align:center;color:#e5d4b5}.cin-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#1a1a1a}.cin-poster img[hidden]{display:none}.books .cin-poster{aspect-ratio:3/4}.cin-info{padding:20px;display:grid;gap:10px}.cinema .cin-info h3{color:#fff;margin:0;font-size:1.25rem}.cin-info p{color:#ccc;margin:0;min-height:3em}.cin-info strong{color:#e5d4b5}.cin-trailer{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:center;background:#1b1b1b;padding:28px;margin:36px 0}.cin-trailer video{width:100%;aspect-ratio:16/9;background:#000}.cin-note,.cin-trailer p{color:#ccc}.cinema .cin-card:hover{border-color:#b49a6c}@media(max-width:700px){.cin-row{grid-auto-columns:78%}.cin-trailer{grid-template-columns:1fr;padding:18px}.cinema .cin-hero{min-height:550px;background-position:65% center}.cin-copy{max-width:100%}}
