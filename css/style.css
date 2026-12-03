@@ -1,3 +1,512 @@
+
+/* =========================================
+   ADENTITI — PREMIUM COMPACT EXPERIENCE
+========================================= */
+
+body.cinema {
+    background: #101010 !important;
+    color: #f5f2eb;
+}
+
+/* Remove excessive section spacing */
+
+.cinema .makore-showcase,
+.cinema .home-mission-strip,
+.cinema main > .section,
+.cinema .home-dark-feature {
+    background: #101010 !important;
+    color: #f5f2eb !important;
+    padding: 32px 0 !important;
+    margin: 0 !important;
+    border: none !important;
+}
+
+/* Consistent content width */
+
+.cinema .makore-showcase .container,
+.cinema main > .section .container,
+.cinema .home-mission-strip .container,
+.cinema .home-dark-feature .container {
+    width: min(1400px, 92%);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* MAKORE heading */
+
+.cinema .makore-section-heading {
+    margin: 0 auto 24px !important;
+    max-width: 850px;
+}
+
+.cinema .makore-eyebrow {
+    background: transparent !important;
+    color: #d9bd88 !important;
+    padding: 0;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.cinema .makore-section-heading h2 {
+    color: #ffffff !important;
+    font-size: clamp(28px, 4vw, 48px);
+    margin: 10px 0 !important;
+    line-height: 1.1;
+}
+
+.cinema .makore-section-heading h2 span {
+    color: #d9bd88 !important;
+}
+
+.cinema .makore-section-heading p {
+    color: #b5b5b5 !important;
+    margin: 8px 0 !important;
+    font-size: 15px;
+}
+
+/* Compact product layout */
+
+.cinema .makore-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px !important;
+    align-items: start !important;
+}
+
+/* Product images */
+
+.cinema .makore-main-image,
+.cinema .makore-gallery-image {
+    background: #181818 !important;
+    border: 1px solid #292929 !important;
+    border-radius: 8px !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    overflow: hidden;
+}
+
+.cinema .makore-main-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.cinema .makore-gallery-bottom {
+    gap: 8px !important;
+    margin-top: 8px !important;
+}
+
+.cinema .makore-gallery-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.cinema .makore-image-note {
+    margin: 8px 0 !important;
+    font-size: 11px;
+    color: #999999;
+}
+
+.cinema .makore-ribbon {
+    top: 12px;
+    left: 0;
+    background: #d9bd88 !important;
+    color: #111111 !important;
+    padding: 8px 14px;
+    font-size: 10px;
+    box-shadow: none;
+}
+
+/* Product information */
+
+.cinema .makore-brand {
+    color: #d9bd88 !important;
+    margin-bottom: 8px !important;
+    font-size: 11px;
+}
+
+.cinema .makore-details h3 {
+    color: #ffffff !important;
+    font-size: clamp(38px, 5vw, 64px);
+    margin: 0 0 6px !important;
+    line-height: 1;
+}
+
+.cinema .makore-tagline {
+    color: #d9bd88 !important;
+    font-size: 20px;
+    margin: 0 0 14px !important;
+}
+
+.cinema .makore-description {
+    white-space: normal !important;
+    color: #cccccc !important;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 16px !important;
+}
+
+/* Game statistics */
+
+.cinema .makore-stats {
+    gap: 8px !important;
+    margin: 0 0 16px !important;
+}
+
+.cinema .makore-stats > div {
+    background: #1b1b1b !important;
+    border: 1px solid #333333 !important;
+    border-radius: 6px !important;
+    padding: 12px 8px !important;
+}
+
+.cinema .makore-stats strong {
+    color: #d9bd88 !important;
+    font-size: 22px;
+}
+
+.cinema .makore-stats span {
+    color: #bbbbbb !important;
+}
+
+/* Product highlights */
+
+.cinema .makore-highlights {
+    margin: 0 0 16px !important;
+}
+
+.cinema .makore-highlights p {
+    color: #dddddd !important;
+    margin: 5px 0 !important;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Purchase panel */
+
+.cinema .makore-purchase {
+    background: #1b1b1b !important;
+    border: 1px solid #333333 !important;
+    border-radius: 8px !important;
+    padding: 18px !important;
+    box-shadow: none !important;
+}
+
+.cinema .makore-price {
+    margin-bottom: 12px !important;
+}
+
+.cinema .makore-price > span {
+    color: #bbbbbb !important;
+    font-size: 10px;
+}
+
+.cinema .makore-price strong {
+    color: #ffffff !important;
+    font-size: 38px;
+}
+
+.cinema .makore-price small {
+    color: #d9bd88 !important;
+}
+
+.cinema .makore-preorder-btn {
+    background: #d9bd88 !important;
+    color: #111111 !important;
+    padding: 14px 18px !important;
+    border-radius: 4px !important;
+    font-size: 14px;
+    box-shadow: none !important;
+}
+
+.cinema .makore-preorder-btn:hover {
+    background: #f0d7a7 !important;
+    transform: none;
+}
+
+.cinema .makore-shipping {
+    color: #dddddd !important;
+    margin: 12px 0 6px !important;
+    font-size: 12px;
+}
+
+.cinema .makore-purchase-note {
+    color: #aaaaaa !important;
+    font-size: 11px;
+    margin: 0 !important;
+}
+
+/* Bottom MAKORE banner */
+
+.cinema .makore-bottom-banner {
+    background: #181818 !important;
+    border-top: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    border-radius: 0 !important;
+    margin-top: 24px !important;
+    padding: 20px 12px !important;
+}
+
+.cinema .makore-bottom-banner > div {
+    gap: 18px !important;
+}
+
+.cinema .makore-bottom-banner span {
+    color: #d9bd88 !important;
+    font-size: clamp(16px, 2vw, 25px);
+}
+
+.cinema .makore-bottom-banner p {
+    margin: 8px 0 0 !important;
+    color: #aaaaaa !important;
+}
+
+/* Mission section */
+
+.cinema .mission-strip-grid {
+    gap: 12px !important;
+}
+
+.cinema .mission-strip-grid > div {
+    background: #181818 !important;
+    border: 1px solid #303030 !important;
+    border-radius: 6px !important;
+    padding: 20px !important;
+    box-shadow: none !important;
+}
+
+.cinema .mission-strip-grid span {
+    color: #d9bd88 !important;
+}
+
+.cinema .mission-strip-grid strong {
+    color: #ffffff !important;
+    margin: 8px 0 !important;
+}
+
+.cinema .mission-strip-grid p {
+    color: #bbbbbb !important;
+    margin: 0 !important;
+    font-size: 14px;
+}
+
+/* Business and education sections */
+
+.cinema .section-head {
+    margin: 0 auto 20px !important;
+}
+
+.cinema .section-head h2 {
+    color: #ffffff !important;
+    margin: 0 0 10px !important;
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+.cinema .section-head p {
+    color: #bbbbbb !important;
+    margin: 0 !important;
+    line-height: 1.6;
+}
+
+.cinema .cards {
+    gap: 12px !important;
+}
+
+.cinema .premium-card {
+    background: #181818 !important;
+    border: 1px solid #303030 !important;
+    border-radius: 6px !important;
+    padding: 22px !important;
+    box-shadow: none !important;
+}
+
+.cinema .premium-card h3 {
+    color: #ffffff !important;
+    margin: 0 0 10px !important;
+}
+
+.cinema .premium-card p {
+    color: #bbbbbb !important;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 12px !important;
+}
+
+.cinema .premium-card a {
+    color: #d9bd88 !important;
+}
+
+.cinema .premium-card:hover {
+    border-color: #d9bd88 !important;
+    transform: none;
+}
+
+/* Why ADENTITI exists */
+
+.cinema .home-dark-inner {
+    gap: 24px !important;
+}
+
+.cinema .home-dark-inner h2 {
+    color: #ffffff !important;
+    margin: 8px 0 !important;
+}
+
+.cinema .home-dark-inner p {
+    color: #bbbbbb !important;
+    margin: 0 !important;
+    line-height: 1.6;
+}
+
+.cinema .home-dark-inner .hero-kicker {
+    color: #d9bd88 !important;
+}
+
+/* Featured impact */
+
+.cinema .portfolio-grid {
+    gap: 12px !important;
+}
+
+.cinema .portfolio-card {
+    border-radius: 6px !important;
+    overflow: hidden;
+    margin: 0 !important;
+}
+
+.cinema .portfolio-card img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Consultation section */
+
+.cinema .cta-strip {
+    background: #181818 !important;
+    border: 1px solid #303030 !important;
+    border-radius: 6px !important;
+    padding: 28px 20px !important;
+    margin: 0 !important;
+}
+
+.cinema .cta-strip h2 {
+    color: #ffffff !important;
+    margin: 0 0 12px !important;
+}
+
+.cinema .cta-strip p {
+    color: #bbbbbb !important;
+    margin: 0 auto 16px !important;
+}
+
+.cinema .hero-buttons {
+    margin: 12px 0 0 !important;
+}
+
+.cinema .btn-primary {
+    background: #d9bd88 !important;
+    color: #111111 !important;
+    border-radius: 4px !important;
+}
+
+/* Compact footer */
+
+.cinema .site-footer {
+    background: #0b0b0b !important;
+    color: #bbbbbb !important;
+    padding: 28px 0 16px !important;
+    margin: 0 !important;
+    border-top: 1px solid #292929;
+}
+
+.cinema .site-footer h3,
+.cinema .site-footer h4 {
+    color: #ffffff !important;
+    margin: 0 0 10px !important;
+}
+
+.cinema .site-footer p {
+    color: #aaaaaa !important;
+    margin: 5px 0 !important;
+    font-size: 13px;
+}
+
+.cinema .site-footer a {
+    color: #d9bd88 !important;
+}
+
+.cinema .footer-bottom {
+    border-top: 1px solid #292929;
+    margin-top: 20px !important;
+    padding-top: 12px !important;
+}
+
+/* Reduce catalogue bottom spacing */
+
+.cinema .cin-catalog {
+    padding-bottom: 24px !important;
+}
+
+.cinema .cin-trailer {
+    margin: 20px 0 !important;
+    padding: 20px !important;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .cinema .makore-showcase,
+    .cinema .home-mission-strip,
+    .cinema main > .section,
+    .cinema .home-dark-feature {
+        padding: 22px 0 !important;
+    }
+
+    .cinema .makore-feature,
+    .cinema .mission-strip-grid,
+    .cinema .home-dark-inner {
+        grid-template-columns: 1fr;
+        gap: 16px !important;
+    }
+
+    .cinema .makore-gallery,
+    .cinema .makore-details {
+        max-width: 100%;
+        margin: 0 !important;
+    }
+
+    .cinema .makore-section-heading {
+        margin-bottom: 18px !important;
+    }
+
+    .cinema .makore-purchase {
+        padding: 16px !important;
+    }
+
+    .cinema .makore-bottom-banner {
+        margin-top: 18px !important;
+    }
+
+    .cinema .premium-card {
+        padding: 16px !important;
+    }
+
+    .cinema .cta-strip {
+        padding: 22px 16px !important;
+    }
+}
+
 /* Homepage only: load after style.css. */
 body.adentiti-storefront {margin:0;background:#f5f2eb;color:#171717;font-family:Inter,Arial,sans-serif;}
 .adentiti-storefront *, .adentiti-storefront *::before,.adentiti-storefront *::after{box-sizing:border-box}
