@@ -25,88 +25,34 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
-<link href="/css/style.css" rel="stylesheet"/>
+
 <script defer="" src="/js/cookie-consent.js"></script>
 <script defer="" src="/js/language.js"></script>
 <script defer="" src="/js/script.js"></script>
-<style>
-/* Scoped cinematic careers theme */
-body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2c2;background:var(--ink)!important;color:#f5f2eb!important;font-family:Inter,Arial,sans-serif;margin:0;line-height:1.6;}
-.adentiti-impact *, .adentiti-impact *::before,.adentiti-impact *::after{box-sizing:border-box;}
-.adentiti-impact .container{width:min(1280px,92%);max-width:1280px;margin-inline:auto;}
-.adentiti-impact .site-header,.adentiti-impact .site-footer{background:#0b0b0b!important;color:#f5f2eb!important;border-color:#303030!important;}
-.adentiti-impact .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px;flex-wrap:wrap;}
-.adentiti-impact .brand-logo{max-height:48px;width:auto;}
-.adentiti-impact .nav-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center;}
-.adentiti-impact .nav-links a{color:#eee!important;font-size:14px;text-decoration:none;}
-.adentiti-impact .nav-links a.active,.adentiti-impact .nav-links a:hover{color:var(--gold)!important;}
-.adentiti-impact main>section{background:var(--ink)!important;color:#f5f2eb!important;padding:28px 0!important;margin:0!important;min-height:0!important;}
-.adentiti-impact .about-hero{padding:36px 0!important;}
-.adentiti-impact .about-inner{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:32px!important;}
-.adentiti-impact .about-visual{min-width:0;background:none!important;box-shadow:none!important;}
-.adentiti-impact .about-visual img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px;}
-.adentiti-impact h1,.adentiti-impact h2,.adentiti-impact h3,.adentiti-impact h4{color:#fff!important;line-height:1.2;margin:0 0 12px!important;}
-.adentiti-impact h1{font-family:Georgia,serif;font-size:clamp(38px,5.5vw,72px);letter-spacing:-.035em;}
-.adentiti-impact h2{font-size:clamp(24px,3vw,38px);}
-.adentiti-impact h3{font-size:clamp(19px,2vw,25px);}
-.adentiti-impact h4{font-size:16px;margin-top:16px!important;}
-.adentiti-impact p,.adentiti-impact li{color:var(--muted)!important;margin:0 0 12px;white-space:normal;}
-.adentiti-impact .hero-kicker{color:var(--gold)!important;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:600;margin-bottom:10px!important;}
-.adentiti-impact .hero-subtitle{font-size:18px;}
-.adentiti-impact .section-head{max-width:850px;margin:0 0 20px!important;text-align:left;}
-.adentiti-impact .cards,.adentiti-impact .role-summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px!important;}
-.adentiti-impact .card,.adentiti-impact .role-summary-card,.adentiti-impact .role-detail,.adentiti-impact .cta-strip{background:var(--panel)!important;border:1px solid #333!important;border-radius:8px!important;padding:24px!important;box-shadow:none!important;margin:0!important;min-width:0;color:#f5f2eb!important;}
-.adentiti-impact .role-summary-card{display:flex;flex-direction:column;align-items:flex-start;}
-.adentiti-impact .role-summary-card .btn{margin-top:auto;}
-.adentiti-impact .role-meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;}
-.adentiti-impact .role-meta span{background:#242424!important;color:var(--gold)!important;border:1px solid #45403a;border-radius:4px;padding:4px 8px;font-size:12px;}
-.adentiti-impact .role-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
-.adentiti-impact ul{padding-left:20px;margin:0 0 12px;}
-.adentiti-impact li{margin-bottom:6px;}
-.adentiti-impact .opportunity-note{background:#252119!important;border-left:3px solid var(--gold);padding:14px;color:#eee!important;margin:12px 0;}
-.adentiti-impact .hero-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0!important;}
-.adentiti-impact .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px!important;border-radius:4px!important;font-size:14px;font-weight:600;text-decoration:none;box-shadow:none!important;white-space:normal;}
-.adentiti-impact .btn-primary{background:var(--gold)!important;color:#111!important;border:1px solid var(--gold)!important;}
-.adentiti-impact .btn-secondary{background:transparent!important;color:var(--gold)!important;border:1px solid var(--gold)!important;}
-.adentiti-impact .btn:hover{filter:brightness(1.12);transform:none!important;}
-.adentiti-impact a:focus-visible{outline:2px solid #fff;outline-offset:4px;}
-.adentiti-impact .cta-strip{margin-top:16px!important;text-align:center;}
-.adentiti-impact .cta-strip a:not(.btn),.adentiti-impact .site-footer a{color:var(--gold)!important;overflow-wrap:anywhere;}
-.adentiti-impact .small-note,.adentiti-impact .application-note{font-size:13px;margin-top:14px;}
-.adentiti-impact .site-footer{padding:28px 0!important;border-top:1px solid #303030;}
-.adentiti-impact .site-footer p{font-size:13px;margin:4px 0;}
-.adentiti-impact section[id]{scroll-margin-top:100px;}
-@media(max-width:850px){.adentiti-impact .about-inner,.adentiti-impact .role-columns{grid-template-columns:1fr;gap:18px!important;}.adentiti-impact .cards,.adentiti-impact .role-summary-grid{grid-template-columns:1fr;}.adentiti-impact main>section{padding:20px 0!important;}.adentiti-impact .card,.adentiti-impact .role-summary-card,.adentiti-impact .role-detail,.adentiti-impact .cta-strip{padding:18px!important;}.adentiti-impact .nav-links{gap:12px;}.adentiti-impact .nav-links a{font-size:13px;}}
-@media(prefers-reduced-motion:reduce){.adentiti-impact *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
-
-.adentiti-impact .impact-results-head{max-width:850px;margin:0 0 20px!important;text-align:left;}
-.adentiti-impact .impact-results-head h1{font-size:clamp(32px,4.5vw,58px);}
-.adentiti-impact .impact-stats,.adentiti-impact .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px!important;margin:0!important;}
-.adentiti-impact .why-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-.adentiti-impact .impact-stat,.adentiti-impact .why-box,.adentiti-impact .art-goals>div,.adentiti-impact .art-story,.adentiti-impact .art-eventbrite{background:var(--panel)!important;border:1px solid #333!important;border-radius:8px!important;padding:24px!important;box-shadow:none!important;color:#f5f2eb!important;margin:0!important;min-width:0;}
-.adentiti-impact .impact-stat h3{color:var(--gold)!important;font-size:clamp(30px,4vw,52px);}
-.adentiti-impact .impact-update-note{font-size:12px;margin-top:12px!important;}
-.adentiti-impact .art-campaign .container{padding:0!important;max-width:1280px!important;}
-.adentiti-impact .art-intro{max-width:none!important;padding:0!important;margin:0 0 20px!important;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;align-items:center;}
-.adentiti-impact .art-intro>*{grid-column:1;margin:0!important;}
-.adentiti-impact .art-intro .art-featured-image{grid-column:2;grid-row:1 / span 5;max-width:none!important;width:100%;padding:0!important;background:none!important;box-shadow:none!important;}
-.adentiti-impact .art-featured-image img{display:block;width:100%;height:auto!important;max-height:520px;object-fit:contain;border-radius:8px;}
-.adentiti-impact .art-intro h2{font-family:Georgia,serif;font-size:clamp(32px,5vw,64px)!important;}
-.adentiti-impact .art-intro h2 em,.adentiti-impact .art-eyebrow,.adentiti-impact .art-goals span,.adentiti-impact .art-launch span{color:var(--gold)!important;}
-.adentiti-impact .art-eyebrow{font-size:11px;letter-spacing:2px;font-weight:600;}
-.adentiti-impact .art-story,.adentiti-impact .art-mission,.adentiti-impact .art-closing{margin:0 0 20px!important;max-width:none!important;}
-.adentiti-impact .art-goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px!important;margin:16px 0 0!important;}
-.adentiti-impact .art-launch{background:#181818;border:1px solid #333!important;padding:18px!important;margin:16px 0!important;color:#fff;}
-.adentiti-impact .art-eventbrite{margin:0 0 16px!important;}
-.adentiti-impact .art-contact,.adentiti-impact .card a:not(.btn){color:var(--gold)!important;}
-.adentiti-impact .art-closing>p:not(.art-eyebrow){margin:12px auto!important;}
-.adentiti-impact .footer-tagline{color:var(--gold)!important;}
-.adentiti-impact .footer-bottom{border-top:1px solid #333;margin-top:16px;padding-top:12px;}
-@media(max-width:850px){.adentiti-impact .art-intro,.adentiti-impact .impact-stats,.adentiti-impact .why-grid{grid-template-columns:1fr;}.adentiti-impact .art-intro .art-featured-image{grid-column:1;grid-row:auto;}.adentiti-impact .art-goals{grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media(max-width:480px){.adentiti-impact .art-goals{grid-template-columns:1fr;}.adentiti-impact .impact-stat,.adentiti-impact .why-box,.adentiti-impact .art-goals>div{padding:16px!important;}}
+<link href="/css/design-system.css" rel="stylesheet"/><link href="/css/pages.css" rel="stylesheet"/><style>
+/* Community impact navigation and campaign layout; shared theme stays external. */
+.adentiti-impact .impact-skip{position:absolute;left:12px;top:-100px;background:var(--gold);color:var(--ink);padding:12px;z-index:1000}.adentiti-impact .impact-skip:focus{top:12px}
+.adentiti-impact .impact-jump{background:#181818;border-block:1px solid var(--border)}
+.adentiti-impact .impact-jump .container{display:flex;flex-wrap:wrap;gap:6px 12px;padding-block:8px}
+.adentiti-impact .impact-jump a{color:var(--text);text-decoration:none;padding:10px 8px;font-size:14px;border-radius:4px;min-height:44px;display:flex;align-items:center}
+.adentiti-impact .impact-jump a:hover{background:#292929;color:var(--gold)}
+.adentiti-impact a:focus-visible,.adentiti-impact summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.adentiti-impact main>section{scroll-margin-top:110px;padding-block:24px}
+.adentiti-impact .impact-results-head{max-width:900px}
+.adentiti-impact .impact-event{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:16px;margin:16px 0}
+.adentiti-impact .impact-event .art-launch,.adentiti-impact .impact-event .art-eventbrite{margin:0;padding:12px;border:0;background:transparent}
+.adentiti-impact .impact-event .art-launch span,.adentiti-impact .impact-event .art-launch strong{display:block}
+.adentiti-impact .impact-event .art-contact{grid-column:1/-1;padding:0 12px}
+.adentiti-impact .impact-expand{border:1px solid var(--border);border-radius:8px;margin:8px 0;background:var(--panel)}
+.adentiti-impact .impact-expand summary{cursor:pointer;padding:16px;color:var(--text);font-weight:600;min-height:48px}
+.adentiti-impact .impact-expand[open] summary{border-bottom:1px solid var(--border);color:var(--gold)}
+.adentiti-impact .impact-expand .art-story,.adentiti-impact .impact-expand .art-mission,.adentiti-impact .impact-expand .art-closing{margin:0;padding:16px;border:0}
+.adentiti-impact .impact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:12px 0}
+.adentiti-impact .impact-small{font-size:13px}.adentiti-impact .cards .card{display:flex;flex-direction:column}.adentiti-impact .cards .card a{margin-top:auto;padding-block:8px}
+@media(max-width:850px){.adentiti-impact .impact-event{grid-template-columns:1fr}.adentiti-impact .impact-jump .container{gap:2px 8px}.adentiti-impact .impact-jump a{font-size:13px}.adentiti-impact main>section{padding-block:20px}.adentiti-impact .impact-event .btn{white-space:normal}}
 </style></head>
-<body class="adentiti-impact">
-<header class="site-header">
+<body class="adentiti-impact adentiti-theme">
+<a class="impact-skip" href="#main-content">Skip to content</a><header class="site-header">
 <div class="container nav">
 <a class="brand" href="/index.html">
 <img alt="ADENTITI logo" class="brand-logo" src="/images/adentiti-fingerprint.png"/>
@@ -114,9 +60,9 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 </a>
 <nav aria-label="Main navigation" class="nav-links"><a href="/index.html#collection">Shop</a><a href="/resources.html">Experiences</a><a href="/services.html">Business</a><a href="/about.html">Our Story</a><a aria-current="page" class="active" href="/community-impact.html">Impact</a><a href="/careers.html">Careers</a></nav>
 </div>
-</header>
-<main>
-<section class="impact-results">
+</header><nav aria-label="Community impact navigation" class="impact-jump"><div class="container"><a href="#our-impact">Our impact</a><a href="#cybersecurity-through-art">Featured campaign</a><a href="#programs">Community programs</a><a href="#focus-areas">Focus areas</a><a href="#initiatives">Initiatives</a><a href="#get-involved">Get involved</a></div></nav>
+<main id="main-content">
+<section class="impact-results" id="our-impact">
 <div class="container">
 <div class="impact-results-head">
 <p class="hero-kicker">Mission Progress</p>
@@ -124,7 +70,7 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 <p>
         ADENTITI Community Impact is working toward a mission of reaching 200,000 people with practical digital safety education, cyberbullying awareness, and social engineering prevention.
       </p>
-</div>
+<div class="hero-buttons"><a class="btn btn-primary" href="#cybersecurity-through-art">Explore featured campaign</a><a class="btn btn-secondary" href="#get-involved">Get involved</a></div></div>
 <div class="impact-stats">
 <div class="impact-stat">
 <h3>450+</h3>
@@ -157,34 +103,10 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 </div>
 <p>Cyber threats are often invisible, but their consequences are real. We believe awareness should go beyond technical language, traditional warnings and complicated explanations.</p>
 <p class="art-question">What if art could make people stop, think and protect themselves?</p>
-</div>
-<div class="art-story">
-<p class="art-eyebrow">THE CAMPAIGN</p>
-<h3>Awareness that stays with you.</h3>
-<p><strong>Cybersecurity Through Art</strong> is an ADENTITI public-awareness campaign using visual storytelling, powerful imagery and thought-provoking messages to make digital safety accessible, memorable and meaningful to everyone.</p>
-<p>Through art, we connect cybersecurity with everyday experiences and encourage people to recognize that digital threats can affect anyone, anywhere.</p>
-</div>
-<div class="art-mission">
-<p class="art-eyebrow">OUR MISSION</p>
-<h3>See differently. Think critically. Stay safer.</h3>
-<p>We aim to transform cybersecurity awareness into an engaging visual experience that inspires curiosity, encourages conversations and promotes safer digital behaviour.</p>
-<div class="art-goals">
-<div><span>01</span><h4>Raise awareness</h4><p>Highlight cybercrime, scams, cyberbullying and digital vulnerabilities.</p></div>
-<div><span>02</span><h4>Make learning accessible</h4><p>Bring clear cybersecurity messages to people of all ages and backgrounds.</p></div>
-<div><span>03</span><h4>Inspire safer choices</h4><p>Encourage reflection, critical thinking and everyday digital safety.</p></div>
-<div><span>04</span><h4>Reach communities</h4><p>Bring awareness into schools, workplaces, universities and public spaces.</p></div>
-</div>
-</div>
-<div class="art-closing">
-<p class="art-eyebrow">ART THAT STARTS CONVERSATIONS</p>
-<h3>A single image can spark curiosity.<br/>A conversation can inspire action.</h3>
-<p>Our goal is not simply to create artwork. It is to create awareness that stays with people long after they have walked away.</p>
-<div class="art-launch">
+</div><div aria-label="Featured event registration" class="impact-event"><div class="art-launch">
 <span>OFFICIAL LAUNCH · DECEMBER 12, 2026 · 11:00 AM</span>
 <strong>See the message. Understand the risk. Inspire change.</strong>
-</div>
-<!-- EVENTBRITE REGISTRATION & ARTWORK PURCHASE -->
-<div class="art-eventbrite">
+</div><div class="art-eventbrite">
 <p>
     Some art decorates walls. Other art inspires change.
     Join us for the official unveiling of Cybersecurity
@@ -197,12 +119,36 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
     Free registration · Limited signed prints ·
     Secure checkout via Eventbrite
   </p>
+</div><a class="art-contact" href="mailto:kafui.bokor@gmail.com?subject=Cybersecurity%20Through%20Art%20Partnership">Explore a partnership <span aria-hidden="true">↗</span></a></div>
+<details class="impact-expand"><summary>About the campaign</summary><div class="art-story">
+<p class="art-eyebrow">THE CAMPAIGN</p>
+<h3>Awareness that stays with you.</h3>
+<p><strong>Cybersecurity Through Art</strong> is an ADENTITI public-awareness campaign using visual storytelling, powerful imagery and thought-provoking messages to make digital safety accessible, memorable and meaningful to everyone.</p>
+<p>Through art, we connect cybersecurity with everyday experiences and encourage people to recognize that digital threats can affect anyone, anywhere.</p>
+</div></details>
+<details class="impact-expand"><summary>Our mission and four campaign goals</summary><div class="art-mission">
+<p class="art-eyebrow">OUR MISSION</p>
+<h3>See differently. Think critically. Stay safer.</h3>
+<p>We aim to transform cybersecurity awareness into an engaging visual experience that inspires curiosity, encourages conversations and promotes safer digital behaviour.</p>
+<div class="art-goals">
+<div><span>01</span><h4>Raise awareness</h4><p>Highlight cybercrime, scams, cyberbullying and digital vulnerabilities.</p></div>
+<div><span>02</span><h4>Make learning accessible</h4><p>Bring clear cybersecurity messages to people of all ages and backgrounds.</p></div>
+<div><span>03</span><h4>Inspire safer choices</h4><p>Encourage reflection, critical thinking and everyday digital safety.</p></div>
+<div><span>04</span><h4>Reach communities</h4><p>Bring awareness into schools, workplaces, universities and public spaces.</p></div>
 </div>
-<a class="art-contact" href="mailto:kafui.bokor@gmail.com?subject=Cybersecurity%20Through%20Art%20Partnership">Explore a partnership <span aria-hidden="true">↗</span></a>
-</div>
+</div></details>
+<details class="impact-expand"><summary>Art that starts conversations</summary><div class="art-closing">
+<p class="art-eyebrow">ART THAT STARTS CONVERSATIONS</p>
+<h3>A single image can spark curiosity.<br/>A conversation can inspire action.</h3>
+<p>Our goal is not simply to create artwork. It is to create awareness that stays with people long after they have walked away.</p>
+
+<!-- EVENTBRITE REGISTRATION & ARTWORK PURCHASE -->
+
+
+</div></details>
 </div>
 </section>
-<section class="section">
+<section class="section" id="programs">
 <div class="container">
 <div class="section-head">
 <h2>Cybersecurity is not only a business problem. It is a community issue.</h2>
@@ -235,7 +181,7 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section" id="focus-areas">
 <div class="container">
 <div class="section-head">
 <h2>Our focus areas</h2>
@@ -271,7 +217,7 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section" id="initiatives">
 <div class="container">
 <div class="section-head">
 <h2>Current and upcoming initiatives</h2>
@@ -304,7 +250,7 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
 </div>
 </div>
 </section>
-<section class="section">
+<section class="section" id="get-involved">
 <div class="container">
 <div class="cta-strip">
 <h2>Bring ADENTITI Community Impact to your school, organization, or community.</h2>
@@ -316,7 +262,7 @@ body.adentiti-impact {--gold:#d9bd88;--ink:#101010;--panel:#181818;--muted:#c2c2
             Contact ADENTITI
           </a>
 </div>
-</div>
+<div class="impact-actions"><a class="btn btn-secondary" href="mailto:kafui.bokor@gmail.com?subject=Senior%20Education%20Sponsorship%20Enquiry">Enquire about sponsoring senior education</a><a class="btn btn-secondary" href="mailto:kafui.bokor@gmail.com?subject=Community%20Partnership%20Enquiry">Become a community partner</a></div><p class="impact-small">Sponsorship enquiries are handled by email. No online contribution is collected on this page.</p><a href="#our-impact">Back to top ↑</a></div>
 </div>
 </section>
 </main>
